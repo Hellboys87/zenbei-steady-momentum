@@ -1,0 +1,1 @@
+{"description":"Zenbei Steady Momentum: cautious trend-following bot for the predicted.gg crypto race (predicted-crypto-race-01), tuned for MPPM gamma=10.","engines":{"node":">=22.18"},"license":"MIT","name":"zenbei-steady-momentum","private":true,"scripts":{"start":"node bot.mjs","test":"node --check bot.mjs && node --check main.ts"},"type":"module","version":"1.0.0"}
